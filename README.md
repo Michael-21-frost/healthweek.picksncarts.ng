@@ -1,0 +1,2 @@
+# healthweek.picksncarts.ng
+promotional
